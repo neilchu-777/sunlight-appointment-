@@ -1,0 +1,5 @@
+{
+  "name": "DentalSync AI - 智慧牙科約診管理",
+  "description": "專為牙醫診所設計的多日曆整合約診系統。支援 Google 日曆群組化管理、跨醫師排程檢視，並結合 Gemini AI 進行診所營運與診療項目分析。",
+  "requestFramePermissions": []
+}
